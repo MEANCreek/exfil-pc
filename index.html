@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exfil PC</title>
+<meta name="description" content="Set up your Windows gaming PC to stream to the Exfil iPhone app.">
+<link rel="icon" href="icon.png">
+<style>
+:root {
+  --khaki: #c4b585; --bone: #d6ccab; --flare: #78ff6e; --amber: #e2a93b;
+  --olive-1: #24261c; --olive-2: #121310; --olive-3: #080806;
+  --line: rgba(196, 181, 133, 0.22); --panel: rgba(36, 38, 28, 0.72); --muted: rgba(214, 204, 171, 0.66);
+  --din: "Bahnschrift", "DIN Alternate", "DIN Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: linear-gradient(180deg, var(--olive-1), var(--olive-2) 45%, var(--olive-3)) fixed, var(--olive-3);
+  color: var(--bone); font: 16px/1.55 var(--body); -webkit-font-smoothing: antialiased;
+}
+main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+header img { width: 52px; height: 52px; }
+h1 { font: 700 34px/1 var(--din); letter-spacing: 0.08em; margin: 0; color: var(--khaki); }
+.tag { font: 600 12px var(--din); letter-spacing: 0.2em; color: var(--muted); margin-top: 4px; }
+h2 { font: 700 15px var(--din); letter-spacing: 0.16em; color: var(--khaki); margin: 36px 0 12px; }
+p { margin: 0 0 12px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+.hero p { font-size: 17px; }
+.btn {
+  display: inline-block; background: var(--khaki); color: #141410; text-decoration: none;
+  font: 700 16px var(--din); letter-spacing: 0.12em; padding: 14px 24px; border-radius: 8px; margin: 8px 0 6px;
+}
+.btn:hover { background: var(--bone); }
+.small { font-size: 13px; color: var(--muted); }
+ol { padding-left: 22px; margin: 0; }
+li { margin-bottom: 10px; }
+b { color: var(--bone); }
+kbd, code {
+  font: 13px ui-monospace, "Cascadia Mono", Consolas, monospace; background: rgba(0,0,0,0.35);
+  border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; color: var(--bone);
+}
+details { border-top: 1px solid var(--line); padding: 12px 0; }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; font-weight: 600; color: var(--bone); }
+summary::marker { color: var(--khaki); }
+details > div { padding: 10px 0 2px; }
+.why { border-left: 3px solid var(--amber); padding: 4px 0 4px 14px; margin: 16px 0 0; }
+a { color: var(--khaki); }
+footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>EXFIL PC</h1>
+      <div class="tag">FOR THE EXFIL IPHONE APP</div>
+    </div>
+  </header>
+
+  <section class="panel hero">
+    <p>Exfil PC gets your Windows gaming PC ready to stream to Exfil on your phone. It installs the streaming host (Apollo) and Tailscale, tunes Windows for low latency, and pairs your phone.</p>
+    <a class="btn" href="https://github.com/MEANCreek/exfil-pc/releases/latest/download/ExfilPC-Setup.exe">DOWNLOAD FOR WINDOWS</a>
+    <div class="small">Windows 10 or 11 on a PC with an Intel or AMD processor. Free.</div>
+    <p class="why small">Your browser or Windows may warn you about this download. That's because Exfil PC is a small app made for friends and isn't code-signed, which costs hundreds of dollars a year. It isn't harmful. The steps below show how to get past each warning.</p>
+  </section>
+
+  <h2>SET IT UP</h2>
+  <div class="panel">
+    <ol>
+      <li>Download <b>ExfilPC-Setup.exe</b> with the button above. If your browser stops it, see <a href="#warnings">the warnings below</a>.</li>
+      <li>Open it. If you see <b>Windows protected your PC</b>, click <b>More info</b>, then <b>Run anyway</b>. Choose <b>Yes</b> when Windows asks to allow changes.</li>
+      <li>Click <b>Next</b>, then <b>Finish</b>. Exfil PC opens. It's in the Start menu and on your desktop from now on.</li>
+      <li>Press <b>SET UP THIS PC</b>. If Windows asks to install a SudoMaker driver, choose <b>Install</b>. If a Tailscale sign-in page opens, sign in with the account you'll use on your phone.</li>
+      <li>On your phone, open Exfil, tap your PC, and type the 4-digit PIN it shows into <b>Pair a phone</b>.</li>
+    </ol>
+    <p class="small" style="margin-top:12px">When it says <b>READY TO STREAM</b>, you're done. Exfil PC updates itself.</p>
+  </div>
+
+  <h2 id="warnings">IF THE DOWNLOAD IS BLOCKED</h2>
+  <details>
+    <summary>Edge: "isn't commonly downloaded" or "couldn't be downloaded"</summary>
+    <div>
+      <ol>
+        <li>Open downloads (<kbd>Ctrl</kbd>+<kbd>J</kbd>).</li>
+        <li>Hover over ExfilPC-Setup.exe and click the <b>…</b> button, then <b>Keep</b>.</li>
+        <li>If it asks again, click <b>Show more</b>, then <b>Keep anyway</b>.</li>
+      </ol>
+    </div>
+  </details>
+  <details>
+    <summary>Chrome or Opera GX: "dangerous" or "suspicious file"</summary>
+    <div>
+      <ol>
+        <li>Open downloads (<kbd>Ctrl</kbd>+<kbd>J</kbd>).</li>
+        <li>Find ExfilPC-Setup.exe and choose <b>Keep</b> (in Chrome it may be under the <b>⋮</b> menu, then <b>Download suspicious file</b>).</li>
+      </ol>
+    </div>
+  </details>
+  <details>
+    <summary>"Virus detected" or "Failed – virus detected"</summary>
+    <div>
+      <p>Microsoft Defender's automatic check sometimes flags new apps it hasn't seen before. To allow it:</p>
+      <ol>
+        <li>Open <b>Windows Security</b> (search for it in the Start menu), then <b>Virus &amp; threat protection</b>.</li>
+        <li>Click <b>Protection history</b> and open the newest item that mentions ExfilPC.</li>
+        <li>Choose <b>Actions</b>, then <b>Allow</b> (or <b>Restore</b>), and answer <b>Yes</b>.</li>
+        <li>Download it again.</li>
+      </ol>
+    </div>
+  </details>
+  <details>
+    <summary>"Windows protected your PC" when opening it</summary>
+    <div><p>Click <b>More info</b>, then <b>Run anyway</b>. Windows shows this for apps that aren't code-signed.</p></div>
+  </details>
+
+  <h2>OTHER WAYS</h2>
+  <p class="small">The plain app without an installer, and every past version with its checksums (SHA256SUMS.txt), are on the <a href="https://github.com/MEANCreek/exfil-pc/releases/latest">releases page</a>. To remove Exfil PC: Settings &gt; Apps &gt; Exfil PC &gt; Uninstall. Apollo and Tailscale stay, so the PC can still stream.</p>
+
+  <footer>Exfil PC · <a href="https://github.com/MEANCreek/exfil-pc">GitHub</a></footer>
+</main>
+</body>
+</html>

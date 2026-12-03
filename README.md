@@ -4,6 +4,8 @@ Sets up a Windows gaming PC to stream to the **Exfil** iPhone app, then shows wh
 
 ## Download
 
+**Easiest: [meancreek.github.io/exfil-pc](https://meancreek.github.io/exfil-pc/)** has the download and step-by-step help if your browser or Windows blocks it.
+
 **[Download the Exfil PC installer (ExfilPC-Setup.exe)](https://github.com/MEANCreek/exfil-pc/releases/latest/download/ExfilPC-Setup.exe)**
 
 1. Open **ExfilPC-Setup.exe** and choose **Yes** when Windows asks to allow changes.
