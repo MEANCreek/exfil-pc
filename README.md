@@ -1,19 +1,84 @@
-# Exfil PC
+<p align="center">
+  <img src="icon.png" width="112" alt="Exfil PC icon">
+</p>
 
-Sets up a Windows gaming PC to stream to the **Exfil** iPhone app, then shows whether it's ready.
+<h1 align="center">Exfil PC</h1>
 
-## Download
+<p align="center">
+  <b>Play your PC games on your iPhone or iPad, at home or away.</b><br>
+  Exfil PC gets your gaming PC ready for the Exfil app in one click.
+</p>
 
-**Easiest: [meancreek.github.io/exfil-pc](https://meancreek.github.io/exfil-pc/)** has the download and step-by-step help if your browser or Windows blocks it.
+<p align="center">
+  <a href="https://github.com/MEANCreek/exfil-pc/releases/latest/download/ExfilPC-Setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-ExfilPC--Setup.exe-c8a24a?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+</p>
 
-**[Download the Exfil PC installer (ExfilPC-Setup.exe)](https://github.com/MEANCreek/exfil-pc/releases/latest/download/ExfilPC-Setup.exe)**
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/MEANCreek/exfil-pc?label=version&color=555" alt="Latest version">
+  <img src="https://img.shields.io/badge/Windows-10_%7C_11-555" alt="Windows 10 or 11">
+  <img src="https://img.shields.io/badge/updates-automatic-555" alt="Updates itself">
+</p>
 
-1. Open **ExfilPC-Setup.exe** and choose **Yes** when Windows asks to allow changes.
-2. If Windows says "Windows protected your PC": **More info > Run anyway** (the app isn't code-signed yet).
-3. Click **Next**, then **Finish**. Exfil PC opens, and it's in the Start menu and on the desktop from then on.
-4. Press **SET UP THIS PC**. If Windows asks to install a SudoMaker driver, choose Install. If a Tailscale sign-in page opens, sign in with the same account you'll use on your phone.
-5. On your phone, open Exfil, tap your PC, and type the 4-digit PIN it shows into **Pair a phone**.
+---
 
-When it says **READY TO STREAM**, you're done. Exfil PC updates itself: when a new version is out, an **Update** button appears at the top. To remove it: Settings > Apps > Exfil PC > Uninstall (Apollo and Tailscale stay, so the PC can still stream).
+## Get going in 3 steps
 
-Needs Windows 10 or 11 on a PC with an Intel or AMD processor. Prefer no installer? `ExfilPC.zip` on the [latest release](https://github.com/MEANCreek/exfil-pc/releases/latest) has the plain app.
+**1. Install it.** Open **ExfilPC-Setup.exe** and click **Yes**, then **Next** and **Finish**.
+
+> Windows may say *"Windows protected your PC"*. That's because Exfil PC is new and not yet signed by a big company. Click **More info → Run anyway**. Your browser might warn you too: choose **Keep**. [Pictures of each warning →](https://meancreek.github.io/exfil-pc/#warnings)
+
+**2. Press SET UP THIS PC.** Exfil PC installs and configures everything for you. Say yes to anything Windows asks (including a display driver), and sign in to Tailscale when your browser opens. Use the same account you'll use on your phone.
+
+**3. Pair your phone.** Open Exfil, tap your PC, and type the 4-digit PIN it shows into **Pair a phone**.
+
+When Exfil PC says **READY TO STREAM**, you're done. 🎮
+
+## What it does for you
+
+- **Installs the streaming host.** It sets up [Apollo](https://github.com/ClassicOldSong/Apollo), which streams your screen, with settings tuned for the lowest latency on your graphics card.
+- **Makes it work away from home.** It sets up [Tailscale](https://tailscale.com), a free private network, so your phone can reach your PC from anywhere without opening router ports.
+- **Fixes what gets in the way.** It checks firewall rules, sleep settings, your graphics driver and stretched or 4:3 pictures, each with a one-click fix.
+- **Shows you what's happening.** It shows whether you're ready to stream, who's connected, and how the stream is doing.
+- **Stays out of the way.** It lives in the system tray and keeps itself up to date.
+
+## Questions
+
+<details>
+<summary><b>Is it safe?</b></summary>
+
+Exfil PC doesn't collect or send any data about you. It only connects to GitHub (for updates and Apollo) and Tailscale (to install it). Streams go directly between your PC and your phone. A phone can only connect after you type its PIN on the PC. Every release lists its SHA-256 checksums in `SHA256SUMS.txt`.
+</details>
+
+<details>
+<summary><b>What do I need?</b></summary>
+
+- A Windows 10 or 11 PC with an Intel or AMD processor (ARM PCs aren't supported).
+- The Exfil app on your iPhone or iPad.
+- A free Tailscale account, if you want to play away from home.
+</details>
+
+<details>
+<summary><b>How do I update it?</b></summary>
+
+You don't have to do anything: when a new version is out, an **Update** button appears at the top of Exfil PC.
+</details>
+
+<details>
+<summary><b>How do I remove it?</b></summary>
+
+Go to **Settings → Apps → Exfil PC → Uninstall**. Apollo and Tailscale stay installed so your PC can still stream. Remove them the same way if you don't want them.
+</details>
+
+<details>
+<summary><b>Something isn't working</b></summary>
+
+Use the feedback option in TestFlight, or [open an issue](https://github.com/MEANCreek/exfil-pc/issues) with what you see on screen.
+</details>
+
+---
+
+<p align="center">
+  <a href="https://meancreek.github.io/exfil-pc/">Download page with step-by-step help</a> ·
+  <a href="https://github.com/MEANCreek/exfil-pc/releases/latest">All downloads and checksums</a><br>
+  <sub>Exfil isn't affiliated with Battlestate Games, Apollo or Tailscale.</sub>
+</p>
