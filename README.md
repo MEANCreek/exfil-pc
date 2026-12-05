@@ -30,7 +30,7 @@
 
 **1. Install it.** Open **ExfilPC-Setup.exe** and click **Yes**, then **Next** and **Finish**.
 
-> Windows may say *"Windows protected your PC"*. Windows shows this for apps that aren't code-signed yet. Click **More info → Run anyway**. Your browser might warn you too: choose **Keep**. [Pictures of each warning →](https://meancreek.github.io/exfil-pc/#warnings)
+> Windows may say *"Windows protected your PC"*. Exfil is a passion project, free while it's in beta, and isn't code-signed yet (signing costs hundreds of dollars a year), so Windows shows this. Click **More info → Run anyway**. Your browser might warn you too: choose **Keep**. [Pictures of each warning →](https://meancreek.github.io/exfil-pc/#warnings)
 
 **2. Press SET UP THIS PC.** Exfil PC installs and configures everything for you. Say yes to anything Windows asks (including a display driver), and sign in to Tailscale when your browser opens. Use the same account you'll use on your phone.
 
@@ -95,5 +95,5 @@ Use the feedback option in TestFlight, or [open an issue](https://github.com/MEA
 <p align="center">
   <a href="https://meancreek.github.io/exfil-pc/">Download page with step-by-step help</a> ·
   <a href="https://github.com/MEANCreek/exfil-pc/releases/latest">All downloads and checksums</a><br>
-  <sub>Exfil isn't affiliated with Battlestate Games, Apollo or Tailscale.</sub>
+  <sub>Exfil is a passion project, free while it's in beta. It isn't affiliated with Battlestate Games, Apollo or Tailscale.</sub>
 </p>
