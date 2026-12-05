@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <img src="media/exfil-demo.gif" width="800" alt="Exfil streaming Escape from Tarkov from a PC to an iPhone at 60 fps">
-  <br><sub>Real stream over home Wi-Fi: about 32 ms, 60 fps, no packet loss. <a href="https://meancreek.github.io/exfil-pc/media/exfil-montage.mp4">Watch in HD</a></sub>
+  <img src="media/exfil-demo.gif" width="800" alt="Exfil streaming Escape from Tarkov from a gaming PC at 60 fps">
+  <br><sub>A real stream from a gaming PC over home Wi-Fi, recorded in Exfil: about 32 ms, 60 fps, no packet loss. <a href="https://meancreek.github.io/exfil-pc/media/exfil-montage.mp4">Watch in HD</a></sub>
 </p>
 
 ---
