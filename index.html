@@ -138,6 +138,19 @@ footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
     <div><p>Click <b>More info</b>, then <b>Run anyway</b>. Windows shows this for apps that aren't code-signed.</p></div>
   </details>
 
+  <h2>RATHER SET IT UP YOURSELF?</h2>
+  <div class="panel">
+    <p>Exfil PC is optional. The Exfil app works with any PC running <a href="https://github.com/ClassicOldSong/Apollo">Apollo</a> or Sunshine, the same streaming software Moonlight uses. Skip anything you have already:</p>
+    <ol style="padding-left:22px;margin:0">
+      <li><b>Install Apollo</b> from its <a href="https://github.com/ClassicOldSong/Apollo/releases/latest">releases page</a>, and set a username and password when its settings page opens.</li>
+      <li><b>Install <a href="https://tailscale.com/download">Tailscale</a></b> on the PC and sign in. Use the same account on your iPhone.</li>
+      <li><b>Keep the PC awake:</b> Windows Settings &gt; System &gt; Power, sleep set to Never while plugged in.</li>
+      <li><b>In Exfil</b>, tap <b>Add PC manually</b> and type the PC's Tailscale address (it starts with 100., click the Tailscale icon in the taskbar to see it).</li>
+      <li><b>Pair:</b> type the 4-digit PIN Exfil shows into Apollo's settings page (<code>https://localhost:47990</code>) under <b>PIN</b>.</li>
+    </ol>
+    <p class="small" style="margin-top:10px">Sunshine works too, but only Apollo can resize the PC's screen to fit your iPhone exactly. Apollo gives full control only to the first device you pair; turn on permissions for others under <b>Clients</b> in its settings page. The Exfil app has these steps too: on the first page of its setup guide, tap "I'd rather set up Apollo and Tailscale myself".</p>
+  </div>
+
   <h2>OTHER WAYS</h2>
   <p class="small">The plain app without an installer, and every past version with its checksums (SHA256SUMS.txt), are on the <a href="https://github.com/MEANCreek/exfil-pc/releases/latest">releases page</a>. To remove Exfil PC: Settings &gt; Apps &gt; Exfil PC &gt; Uninstall. Apollo and Tailscale stay, so the PC can still stream.</p>
 

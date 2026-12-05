@@ -38,6 +38,18 @@
 
 When Exfil PC says **READY TO STREAM**, you're done. 🎮
 
+### Rather set it up yourself?
+
+Exfil PC is optional. The Exfil app works with any PC running [Apollo](https://github.com/ClassicOldSong/Apollo) or Sunshine, the same streaming software Moonlight uses. Skip anything you have already:
+
+1. **Install Apollo** from its [releases page](https://github.com/ClassicOldSong/Apollo/releases/latest), and set a username and password when its settings page opens.
+2. **Install [Tailscale](https://tailscale.com/download)** on the PC and sign in. Use the same account on your iPhone.
+3. **Keep the PC awake:** Windows Settings → System → Power, sleep set to Never while plugged in.
+4. **In Exfil**, tap **Add PC manually** and type the PC's Tailscale address (it starts with `100.`; click the Tailscale icon in the taskbar to see it).
+5. **Pair:** type the 4-digit PIN Exfil shows into Apollo's settings page (`https://localhost:47990`) under **PIN**.
+
+Sunshine works too, but only Apollo can resize the PC's screen to fit your iPhone exactly. Apollo gives full control only to the first device you pair; turn on permissions for others under **Clients** in its settings page.
+
 ## Built for iPhone Duo
 
 Exfil was made on an iPhone Duo and follows it as you fold and turn it.
