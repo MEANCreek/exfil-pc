@@ -42,6 +42,11 @@ When Exfil PC says **READY TO STREAM**, you're done. 🎮
 
 Exfil was made on an iPhone Duo and follows it as you fold and turn it.
 
+<p align="center">
+  <a href="https://meancreek.github.io/exfil-pc/media/exfil-duo.mp4"><img src="media/exfil-duo-poster.jpg" width="640" alt="Escape from Tarkov on an unfolded iPhone Duo with Exfil's combat controls"></a>
+  <br><sub>An offline raid on an unfolded iPhone Duo, with Exfil's Tarkov combat controls. <a href="https://meancreek.github.io/exfil-pc/media/exfil-duo.mp4">▶ Watch the video</a></sub>
+</p>
+
 - **Unfold it for the big picture.** Open flat in landscape, the stream fills the big inner screen in sharp 16:9, with Tarkov combat controls on top.
 - **Hold it upright to use it like a laptop.** The game stays on top, and a trackpad, keys and your own buttons sit underneath. Pinch to zoom in on the map or your inventory.
 - **Fold, unfold or rotate any time.** Exfil resizes the PC's screen to match and reconnects in a few seconds. There's nothing to set.
