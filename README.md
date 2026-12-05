@@ -30,7 +30,7 @@
 
 **1. Install it.** Open **ExfilPC-Setup.exe** and click **Yes**, then **Next** and **Finish**.
 
-> Windows may say *"Windows protected your PC"*. That's because Exfil PC is new and not yet signed by a big company. Click **More info → Run anyway**. Your browser might warn you too: choose **Keep**. [Pictures of each warning →](https://meancreek.github.io/exfil-pc/#warnings)
+> Windows may say *"Windows protected your PC"*. Windows shows this for apps that aren't code-signed yet. Click **More info → Run anyway**. Your browser might warn you too: choose **Keep**. [Pictures of each warning →](https://meancreek.github.io/exfil-pc/#warnings)
 
 **2. Press SET UP THIS PC.** Exfil PC installs and configures everything for you. Say yes to anything Windows asks (including a display driver), and sign in to Tailscale when your browser opens. Use the same account you'll use on your phone.
 
@@ -59,9 +59,9 @@ It works on any recent iPhone or iPad too.
 ## Questions
 
 <details>
-<summary><b>Is it safe?</b></summary>
+<summary><b>What does it install and connect to?</b></summary>
 
-Exfil PC doesn't collect or send any data about you. It only connects to GitHub (for updates and Apollo) and Tailscale (to install it). Streams go directly between your PC and your phone. A phone can only connect after you type its PIN on the PC. Every release lists its SHA-256 checksums in `SHA256SUMS.txt`.
+It installs Apollo and Tailscale, and changes only the Windows settings shown in its checklist. Exfil PC doesn't collect or send any data about you. It only connects to GitHub (for updates and Apollo) and Tailscale (to install it). Streams go directly between your PC and your phone. A phone can only connect after you type its PIN on the PC. Every release lists its SHA-256 checksums in `SHA256SUMS.txt`.
 </details>
 
 <details>
