@@ -19,6 +19,11 @@
   <img src="https://img.shields.io/badge/updates-automatic-555" alt="Updates itself">
 </p>
 
+<p align="center">
+  <img src="media/exfil-demo.gif" width="800" alt="Exfil streaming Escape from Tarkov from a PC to an iPhone at 60 fps">
+  <br><sub>Real stream over home Wi-Fi: about 32 ms, 60 fps, no packet loss. <a href="https://meancreek.github.io/exfil-pc/media/exfil-montage.mp4">Watch in HD</a></sub>
+</p>
+
 ---
 
 ## Get going in 3 steps
