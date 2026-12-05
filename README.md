@@ -5,7 +5,7 @@
 <h1 align="center">Exfil PC</h1>
 
 <p align="center">
-  <b>Play your PC games on your iPhone or iPad, at home or away.</b><br>
+  <b>Play your PC games on your iPhone, iPhone Duo or iPad, at home or away.</b><br>
   Exfil PC gets your gaming PC ready for the Exfil app in one click.
 </p>
 
@@ -37,6 +37,16 @@
 **3. Pair your phone.** Open Exfil, tap your PC, and type the 4-digit PIN it shows into **Pair a phone**.
 
 When Exfil PC says **READY TO STREAM**, you're done. 🎮
+
+## Built for iPhone Duo
+
+Exfil was made on an iPhone Duo and follows it as you fold and turn it.
+
+- **Unfold it for the big picture.** Open flat in landscape, the stream fills the big inner screen in sharp 16:9, with Tarkov combat controls on top.
+- **Hold it upright to use it like a laptop.** The game stays on top, and a trackpad, keys and your own buttons sit underneath. Pinch to zoom in on the map or your inventory.
+- **Fold, unfold or rotate any time.** Exfil resizes the PC's screen to match and reconnects in a few seconds. There's nothing to set.
+
+It works on any recent iPhone or iPad too.
 
 ## What it does for you
 
