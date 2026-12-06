@@ -82,6 +82,18 @@ It installs Apollo and Tailscale, and changes only the Windows settings shown in
 </details>
 
 <details>
+<summary><b>Could streaming get me banned?</b></summary>
+
+Exfil is remote play, the same idea as Parsec or Steam Link: your PC runs the game, and your phone shows the picture and sends the presses you make.
+
+- **One press, one action.** Every button sends exactly the key or click you'd press on your keyboard. Exfil never repeats, times or chains input on its own.
+- **No macros, rapid fire, recoil help or aim assist.** Not now, not ever.
+- **It never touches the game.** Exfil and Exfil PC don't read or change any game's files or memory.
+
+Anti-cheat decisions belong to each game's developer, so no streaming app can promise you won't be banned. If you're unsure about a game, check its rules or ask its support team.
+</details>
+
+<details>
 <summary><b>What do I need?</b></summary>
 
 - A Windows 10 or 11 PC with an Intel or AMD processor (ARM PCs aren't supported).
