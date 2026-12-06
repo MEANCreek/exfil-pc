@@ -86,7 +86,7 @@ It installs Apollo and Tailscale, and changes only the Windows settings shown in
 
 Exfil is remote play, the same idea as Parsec or Steam Link: your PC runs the game, and your phone shows the picture and sends the presses you make.
 
-- **One press, one action.** Every button sends exactly the key or click you'd press on your keyboard. Exfil never repeats, times or chains input on its own.
+- **You're always in control.** Every button sends the key or click you press, once. Sticks and the scroll slider move the mouse or scroll only while you hold them, faster the further you push, and stop the moment you let go. Exfil never presses anything on its own and never chains keys together.
 - **No macros, rapid fire, recoil help or aim assist.** Not now, not ever.
 - **It never touches the game.** Exfil and Exfil PC don't read or change any game's files or memory.
 
