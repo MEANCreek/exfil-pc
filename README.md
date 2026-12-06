@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/MEANCreek/exfil-pc/releases/latest/download/ExfilPC-Setup.exe"><img src="https://img.shields.io/badge/Download_for_Windows-ExfilPC--Setup.exe-c8a24a?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
-  <a href="https://testflight.apple.com/join/tVa1K2BH"><img src="https://img.shields.io/badge/iPhone_beta-TestFlight-c8a24a?style=for-the-badge&logo=apple&logoColor=white" alt="Get the iPhone beta on TestFlight"></a>
+  <a href="https://testflight.apple.com/join/2P3PWhw3"><img src="https://img.shields.io/badge/iPhone_beta-TestFlight-c8a24a?style=for-the-badge&logo=apple&logoColor=white" alt="Get the iPhone beta on TestFlight"></a>
 </p>
 
 <p align="center">The iPhone app is open source: <a href="https://github.com/MEANCreek/exfil-ios">MEANCreek/exfil-ios</a></p>
