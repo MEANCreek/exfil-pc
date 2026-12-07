@@ -126,6 +126,7 @@ Use the feedback option in TestFlight, or [open an issue](https://github.com/MEA
 
 <p align="center">
   <a href="https://meancreek.github.io/exfil-pc/">Download page with step-by-step help</a> ·
-  <a href="https://github.com/MEANCreek/exfil-pc/releases/latest">All downloads and checksums</a><br>
+  <a href="https://github.com/MEANCreek/exfil-pc/releases/latest">All downloads and checksums</a> ·
+  <a href="https://meancreek.github.io/exfil-pc/terms.html">Terms of use</a><br>
   <sub>Exfil is a passion project, free while it's in beta. It isn't affiliated with Battlestate Games, Apollo or Tailscale.</sub>
 </p>
